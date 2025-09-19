@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../Home Page/css/style.css">
+    <title>Cats Store</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+    <header>
+        <div class="start-header">
+            <i class="fa-solid fa-bars"></i>
+        <div class="logo"><h1>Cat<span>S</span>tore</h1></div>
+             <nav>
+               <ul>
+                    <li><a href="../Home Page/index.html">Home</a></li>
+                    <li><a href="../Gallery/index.html">Gallery</a></li>
+                    <li><a href="../About Us/index.html">About Us</a></li>
+                    <li><a href="../Contact Us/index.html">Contact Us</a></li>
+                    <li><a href="../Login/index.html">Login</a></li>
+                </ul>
+            </nav>
+        </div>
+          <div class="end-header">
+            <i class="fa-solid fa-magnifying-glass"></i>
+           <form action="#" method="get" autocomplete="off">
+             <input type="search" name="search" placeholder="Search your Cat now...">
+           </form>
+           <a href="../Signin/index.html">Sign in</a>
+        </div>
+    </header>
+
+    <main>
+        <h1>Welcome To Cat Store</h1>
+        <p>Whether you're looking for cute cat photos or products that make your cat’s life easier, you’ll find it all in one place</p>
+        <button type="button">Explore Products</button>
+    </main>
+    <div class="container-image">
+      <div class="card card-1"></div>
+      <div class="card card-2"></div>
+      <div class="card card-3"></div>
+      <div class="card card-4"></div>
+    </div>
+<footer>
+
+
+</footer>
+
+</body>
+</html>

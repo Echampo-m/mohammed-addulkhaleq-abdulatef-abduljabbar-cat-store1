@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cat Store</title>
+<style>
+
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Tahoma', sans-serif;
+  }
+
+  body {
+    background-color: #f9f9f9;
+    color: #333;
+    line-height: 1.6;
+  }
+
+  nav.navbar {
+    background-color: #222;
+    color: white;
+    padding: 10px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  nav.navbar a.brand {
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 1.5rem;
+  }
+
+  nav.navbar .nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 5px;
+  }
+
+  nav.navbar .nav-links a {
+    color: white;
+    text-decoration: none;
+    padding: 5px 10px;
+    transition: 0.3s;
+  }
+
+  nav.navbar .nav-links a:hover,
+  nav.navbar .nav-links a.active {
+    background-color: #3499c8;
+    border-radius: 5px;
+  }
+
+ 
+  section.container {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 0 15px;
+  }
+
+  section h1, section h2 {
+    margin-bottom: 10px;
+    color: #222;
+  }
+
+  section p {
+    margin-bottom: 15px;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 15px;
+  }
+
+  table th, table td {
+    border: 1px solid #ccc;
+    padding: 8px 12px;
+    text-align: right;
+  }
+
+  table th {
+    background-color:  rgb(52, 153, 200);
+    color: white;
+  }
+
+  table tr:nth-child(even) {
+    background-color: #f2f2f2;
+  }
+
+  ul {
+    margin-left: 20px;
+    list-style-type: disc;
+  }
+
+
+  @media (max-width: 768px) {
+    nav.navbar {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    nav.navbar .nav-links {
+      flex-direction: column;
+      gap: 5px;
+      width: 100%;
+    }
+
+    table th, table td {
+      font-size: 14px;
+    }
+  }
+</style>
+</head>
+<body>
+
+
+<nav class="navbar">
+  <a href="index.html" class="brand">Cat Shop</a>
+  <div class="nav-links">
+    <a href="../Home Page/index.html">Home</a>
+    <a href="../Gallery/index.html">Shop</a>
+    <a href="../Contact Us/index.html">Contact</a>
+    <a href="../Login/index.html">Login/Register</a>
+  </div>
+</nav>
+
+
+<section class="container">
+  <h1>من نحن</h1>
+  <p>نؤمن أن تبنّي/شراء قطة تجربة جميلة ومسؤولية. لذلك نهتم بالتطعيمات الأساسية، النظافة، وتعويد القطط على صندوق الرمل قبل التسليم.</p>
+
+  <h2>أنواع القطط المتوفرة</h2>
+  <div class="table-responsive">
+    <table>
+      <thead>
+        <tr><th>السلالة</th><th>الوصف</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>British Shorthair</td><td>هادئة واجتماعية، فراء كثيف.</td></tr>
+        <tr><td>Siamese</td><td>ذكية ونشيطة، شديدة التعلق بالمالك.</td></tr>
+        <tr><td>Maine Coon</td><td>ضخمة وودودة، مناسبة للعائلات.</td></tr>
+        <tr><td>Persian</td><td>لطيفة وتحب الهدوء، تحتاج تمشيطاً دورياً.</td></tr>
+        <tr><td>Ragdoll</td><td>محبة للعناق، شخصية هادئة.</td></tr>
+        <tr><td>Scottish Fold</td><td>أذنان مطويتان ومظهر لطيف.</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <ul>
+    <li>فحص بيطري قبل التسليم</li>
+    <li>سجل تطعيمات محدث</li>
+    <li>نصائح عناية وغذاء للأيام الأولى</li>
+  </ul>
+</section>
+
+</body>
+</html>
